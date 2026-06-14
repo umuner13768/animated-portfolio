@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+/* HERO */
+header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  font-size: 45px;
+  animation: fadeDown 1s ease;
+}
+
+.typing {
+  color: #38bdf8;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+  background: #111827;
+  animation: fadeUp 1.2s ease;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 60px;
+}
+
+.card {
+  background: #1f2937;
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #38bdf8;
+}
+
+/* LINKS */
+.card a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  display: block;
+}
+
+.card:hover a {
+  color: black;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  padding: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
